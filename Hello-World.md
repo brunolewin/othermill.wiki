@@ -49,75 +49,97 @@ Files
 The Othermill will go through its homing procedure, which will take a few seconds. You’re now ready to set up your file!
 
 ### Step 3: Set Up Your File in Otherplan
-*In Otherplan, click Open Files and select the HelloWorld.nc file that you downloaded.
-*You’ll see a rendered version of the file appear on the machining bed in Otherplan, and the file name should appear on the right side of the screen with some options and buttons below. The material dimensions haven’t been set yet, however, so while the file will appear on the top of the material, it will still look strange.
+* In Otherplan, click Open Files and select the HelloWorld.nc file that you downloaded.
+* You’ll see a rendered version of the file appear on the machining bed in Otherplan, and the file name should appear on the right side of the screen with some options and buttons below. The material dimensions haven’t been set yet, however, so while the file will appear on the top of the material, it will still look strange.
 
+![](https://othermachine.co/assets/pb31.jpg)
 pb31 
-*On the right-hand side of the screen, you’ll see the Configure column, which is made of expandable menus labeled Tool, Material, and Move By, followed by a button labeled Open Files.
-*Expand out the Material arrow, and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your FR-1 PCB blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
+* On the right-hand side of the screen, you’ll see the Configure column, which is made of expandable menus labeled Tool, Material, and Move By, followed by a button labeled Open Files.
+* Expand out the Material arrow, and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your FR-1 PCB blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
 
+
+![](https://othermachine.co/assets/pb32.jpg)
 pb32 
-*Use your calipers to measure the width and length of your material. 
+* Use your calipers to measure the width and length of your material. 
 
+![](https://othermachine.co/assets/pb33.jpg)
 pb33 
-*Enter the width as the x value, the length as the y value, and the thickness as the z value.
-*In the Placement bar directly underneath the z value for the material dimension, enter in .003" (0.076mm) in the z field of the Placement drop-down. This will raise the plan .003" (0.076mm) to make up for the thickness of the tape underneath the board.
+* Enter the width as the x value, the length as the y value, and the thickness as the z value.
+* In the Placement bar directly underneath the z value for the material dimension, enter in .003" (0.076mm) in the z field of the Placement drop-down. This will raise the plan .003" (0.076mm) to make up for the thickness of the tape underneath the board.
 
+![](https://othermachine.co/assets/pb34.jpg)
 pb34 
-*Now, in the panel for the plan you opened, select the tool you’re going to use to cut out the circuit board. It should match the tool selected in the G-code, which, in this case, is a 1/32" flat endmill. You can tell by opening the G-code file in a good plain-text editor — the tool is named right at the top. We generated this G-code by exporting it from the other version of Otherplan available from our site, but you can generate G-code any way you like (more on this in our Basic Project Workflow support guide).
+* Now, in the panel for the plan you opened, select the tool you’re going to use to cut out the circuit board. It should match the tool selected in the G-code, which, in this case, is a 1/32" flat endmill. You can tell by opening the G-code file in a good plain-text editor — the tool is named right at the top. We generated this G-code by exporting it from the other version of Otherplan available from our site, but you can generate G-code any way you like (more on this in our Basic Project Workflow support guide).
 
 Your file is ready! Next comes the tool setup.
 
 ### Step 4: Set Up Your Tool
-*In the upper-right corner of the Otherplan window, click on Set to set your tool. This will lower the z-carriage, making it easier to install an endmill, and it will also bring up a dialogue box to walk you through the tool-changing process.
+* In the upper-right corner of the Otherplan window, click on Set to set your tool. This will lower the z-carriage, making it easier to install an endmill, and it will also bring up a dialogue box to walk you through the tool-changing process.
 
+![](https://othermachine.co/assets/pb42.jpg)
 pb42 
 
+![](https://othermachine.co/assets/pb41.jpg)
 pb41 
-*In the dialogue box in Otherplan, click Continue and select the tool you want to use. Make sure to choose the 1/32" flat end mill.
 
+* In the dialogue box in Otherplan, click Continue and select the tool you want to use. Make sure to choose the 1/32" flat end mill.
+
+![](https://othermachine.co/assets/pb43.jpg)
 pb43 
-*Remove the collet from your accessories kit if you haven’t already installed it. The collet is the round device with a hole through it that holds your tool in the machine. Fit the collet, wide end first, into the collet nut, the threaded piece on the end of the spindle where you would expect a tool to go. Then, screw the nut loosely back onto the spindle shaft.
+* The collet is the round device with a hole through it that holds your tool in the machine. It should already be installed on the mill. If you need to put it back, fit the collet, wide end first, into the collet nut, the threaded piece on the end of the spindle where you would expect a tool to go. Then, screw the nut loosely back onto the spindle shaft.
 
+![](https://othermachine.co/assets/Inserting-collet-1.gif)
 Inserting-collet-1
-*Slide a 1/32" flat endmill into the collet until just a little bit of the wide part of the shaft sticks out. Then use the two wrenches that came with your Othermill to tighten the collet nut onto the spindle. It doesn’t have to be super tight, just snug plus a little bit.
 
+* Slide a 1/32" flat endmill into the collet until just a little bit of the wide part of the shaft sticks out. Then use the two wrenches that came with your Othermill to tighten the collet nut onto the spindle. It doesn’t have to be super tight, just snug plus a little bit.
+
+![](https://othermachine.co/assets/Inserting-a-tool.gif)
 Inserting a tool
-*Click Continue, and the mill will position the tool over the bed. Since we haven’t put the material onto the mill yet, we don’t have to worry about where the tool touches down.
+
+* Click Continue, and the mill will position the tool over the bed. Since we haven’t put the material onto the mill yet, we don’t have to worry about where the tool touches down.
+
 
 Note: In the future, if you have material loaded before you locate the tool, the machine will go to a spot on the bed it thinks is clear. In that case, make sure the material is truly not in the way, and if it is, double check your material dimensions in Otherplan. Also make sure the tool is not going to sink itself into an alignment bracket hole on the bed. If you are not quite sure where on the bed the tool will touch down, keep your finger on the ESC key and press it if anything looks out of place.
-*Click on Locate Tool. The tool will descend to the surface of the machining bed and calculate where the tip of the tool is in space. When the touch-off is complete, the tool will retract but stay in place above the machining bed.
+* Click on Locate Tool. The tool will descend to the surface of the machining bed and calculate where the tip of the tool is in space. When the touch-off is complete, the tool will retract but stay in place above the machining bed.
 
+![](https://othermachine.co/assets/pb44.jpg)
 pb44 
 
 ### Step 5: Put Your Board on the Milling Bed
 
 Now it’s time to position your FR-1 in the machine!
-*Expand out the Move By arrow underneath the materials settings. Click the Loading button. This will bring the bed of the mill forward.
-*On the non-copper side of the FR-1 PCB blank, put an even, non-overlapping layer of double-sided tape across the entire surface.
+* Expand out the Move By arrow underneath the materials settings. Click the Loading button. This will bring the bed of the mill forward.
+* On the non-copper side of the FR-1 PCB blank, put an even, non-overlapping layer of double-sided tape across the entire surface.
 
+![](https://othermachine.co/assets/pb51.jpg)
 pb51 
-*Flip the board tape side down, and stick it to the bed of the mill so that the bottom left corner of the board is flush with the bottom left corner of the aluminum bed.
+* Flip the board tape side down, and stick it to the bed of the mill so that the bottom left corner of the board is flush with the bottom left corner of the aluminum bed.
 
+![](https://othermachine.co/assets/pb52.jpg)
 pb52 
-*Click on the Home button to retract the bed to the home position.
+* Click on the Home button to retract the bed to the home position.
 
 Step 6: Cut Your Board
 
 It’s a good idea to stay close by your mill while it’s cutting. Never leave a working mill unattended.
-*Grab whatever you need to get cozy with your Othermill for the next hour or so.
-*Click the Start Cutting button inside the “HelloWorld.nc” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
+* Grab whatever you need to get cozy with your Othermill for the next hour or so.
+* Click the Start Cutting button inside the “HelloWorld.nc” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
 
+![](https://othermachine.co/assets/pb61.jpg)
 pb61 
 
+![](https://othermachine.co/assets/hw6%20carve-1.jpg)
 hw6 carve-1 
-*When the mill is finished, vacuum all the chips out and click the Loading button. Grab a cheese knife or a putty scraper and gently pry up the FR-1 board as well as the separated pieces that were cut from it.
+* When the mill is finished, vacuum all the chips out and click the Loading button. Grab a cheese knife or a putty scraper and gently pry up the board as well as the separated pieces that were cut from it.
 
+![](https://othermachine.co/assets/hw6%20vacuumed-1.jpg)
 hw6 vacuumed-1 
 
+![](https://othermachine.co/assets/hw%206%20scrape-1.jpg)
 hw 6 scrape-1 
-*Clean the edges of your board with a Scotch-Brite pad and use a knife or engraving bit to clear out the slots.
+* Clean the edges of your board with a Scotch-Brite pad and use a knife or engraving bit to clear out the slots.
 
+![](https://othermachine.co/assets/pb31.jpg)
 hw6 scotch-1 
 
 Note: Due to occasional variation in PCB blank thickness, you might notice that when the machine starts cutting, it’s just grazing the surface of the board; this is fine — it will cut all the way through the copper if you let the job complete.
@@ -130,4 +152,3 @@ We hope you make many more, and when you do, share them with us! Find us @otherm
 Have questions? Email us at CNCTalk and we’ll be happy to help!
 
 For more information about new kits, store goodies, stories we tell, and machine updates, check us out at othermachine.co.
-
