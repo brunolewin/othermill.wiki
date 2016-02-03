@@ -1,10 +1,10 @@
-## Hello World (Otherplan Public Beta) - Maker Garage Edition
+## Hello World - Maker Garage Edition
 
-The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs.  
-
-In this tutorial, you will use Otherplan, the software that drives the CNC mill. It's already installed on PC next to the Othermill. 
+The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs. This is tutorial is based on [Other Machine's Hello World](https://othermachine.co/support/tutorials/hello-world-otherplan-public-beta/) and modified with their permission.
 
 This tutorial is designed for Othermill and CNC beginners, and we will walk you through all the steps.
+
+You will use Otherplan, the software that drives the CNC mill. It's already installed on PC next to the Othermill in the Garage. 
 
 This tutorial covers:
 
@@ -12,10 +12,12 @@ This tutorial covers:
 * Getting familiar with basic operations of the Othermill: loading tools, loading material, running a job
 * Using Otherplan with a PCB design (the file is provided in the next step)
 
-You will find the wrenches, end mill and pre-cut pieces of MDF in the drawer under the Othermill.
+You will find the wrenches, end mill and pre-cut pieces of material in the drawer under the Othermill.
 
 ### Step 1: Materials, Tools, Files
 
+
+![](assets/t1p01.jpg)
 hw3-1 
 
 Tools
@@ -27,7 +29,7 @@ Tools
 
 
 Materials
-* 2"x2" MDF board
+* Boards (MDF or PCB)
 * Double sided tape
 
 
