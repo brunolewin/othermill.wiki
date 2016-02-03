@@ -1,6 +1,6 @@
 ## Hello World - Maker Garage Edition
 
-The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs. This is tutorial is based on [Other Machine's Hello World](https://othermachine.co/support/tutorials/hello-world-otherplan-public-beta/) and modified with their permission.
+The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs. This is tutorial is based on [Other Machine's Hello World](https://othermachine.co/support/tutorials/hello-world-otherplan-public-beta/) and modified with their permission to make it shorter and use cheaper material!
 
 This tutorial is designed for Othermill and CNC beginners, and we will walk you through all the steps.
 
