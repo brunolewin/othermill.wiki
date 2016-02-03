@@ -23,6 +23,8 @@ The following modules will be of most use for CNC Milling:
 * Modeling
 * CAM 
 
+You can also do this _after_ doing Part 3
+
 
 ## Part 3 – Milling from an existing Fusion 360 project - Apx 2 hours 
 Link: [Making a custom ring](https://othermachine.co/support/tutorials/custom-aluminum-and-brass-rings/)
