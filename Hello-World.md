@@ -51,7 +51,7 @@ Files
 The Othermill will go through its homing procedure, which will take a few seconds. You’re now ready to set up your file!
 
 ### Step 3: Set Up Your File in Otherplan
-* In Otherplan, click Open Files and select the HelloWorld.nc file that you downloaded.
+* In Otherplan, click Open Files and select the HelloWorld.brd file that you downloaded.
 * You’ll see a rendered version of the file appear on the machining bed in Otherplan, and the file name should appear on the right side of the screen with some options and buttons below. The material dimensions haven’t been set yet, however, so while the file will appear on the top of the material, it will still look strange.
 
 ![](https://othermachine.co/assets/pb31.jpg)
@@ -109,9 +109,9 @@ pb44
 
 ### Step 5: Put Your Board on the Milling Bed
 
-Now it’s time to position your FR-1 in the machine!
+Now it’s time to position your board in the machine!
 * Expand out the Move By arrow underneath the materials settings. Click the Loading button. This will bring the bed of the mill forward.
-* On the non-copper side of the FR-1 PCB blank, put an even, non-overlapping layer of double-sided tape across the entire surface.
+* On the backside of the blank, put an even, non-overlapping layer of double-sided tape across the entire surface.
 
 ![](https://othermachine.co/assets/pb51.jpg)
 pb51 
@@ -125,14 +125,14 @@ Step 6: Cut Your Board
 
 It’s a good idea to stay close by your mill while it’s cutting. Never leave a working mill unattended.
 * Grab whatever you need to get cozy with your Othermill for the next hour or so.
-* Click the Start Cutting button inside the “HelloWorld.nc” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
+* Click the Start Cutting button inside the “HelloWorld.brd” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
 
 ![](https://othermachine.co/assets/pb61.jpg)
 pb61 
 
 ![](https://othermachine.co/assets/hw6%20carve-1.jpg)
 hw6 carve-1 
-* When the mill is finished, vacuum all the chips out and click the Loading button. Grab a cheese knife or a putty scraper and gently pry up the board as well as the separated pieces that were cut from it.
+* When the mill is finished, vacuum all the chips out and click the Loading button. Grab a putty scraper and gently pry up the board as well as the separated pieces that were cut from it.
 
 ![](https://othermachine.co/assets/hw6%20vacuumed-1.jpg)
 hw6 vacuumed-1 
