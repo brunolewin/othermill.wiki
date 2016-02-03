@@ -5,9 +5,11 @@ These hands-on lessons will get you up to speed on the basics of CNC milling wit
 ## Part 1 - Othermill Basics - Apx 1 hour 
 Link: [Hello World Project](Hello-World)
 
-_This is a prereq to using the Othermill._
+_This is a prereq to using the Othermill for other projects._
 
-This easy course will allow to learn basic operation of a CNC mill: getting familiar with the Othermill, installing tools, preparing material, running a job. It's hands on, take it at the Othermill setup in the B27 Garage. 
+This easy course will allow to learn basic operation of a CNC mill: getting familiar with the Othermill, installing tools, preparing material, running a job. 
+
+It's hands on, take it at the Othermill setup in the B27 Garage. 
 
 After taking this, you'll be able to explore other training material and projects from the [Other Machine site](https://othermachine.co/support/).
 
