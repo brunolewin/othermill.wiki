@@ -62,7 +62,7 @@ pb31
 
 ![](https://othermachine.co/assets/pb32.jpg)
 pb32 
-* Use your calipers to measure the width and length of your material. 
+* Use your calipers to measure the width, length and thickness of your material. 
 
 ![](https://othermachine.co/assets/pb33.jpg)
 pb33 
@@ -71,7 +71,7 @@ pb33
 
 ![](https://othermachine.co/assets/pb34.jpg)
 pb34 
-* Now, in the panel for the plan you opened, select the tool you’re going to use to cut out the circuit board. It should match the tool selected in the G-code, which, in this case, is a 1/32" flat endmill. You can tell by opening the G-code file in a good plain-text editor — the tool is named right at the top. We generated this G-code by exporting it from the other version of Otherplan available from our site, but you can generate G-code any way you like (more on this in our Basic Project Workflow support guide).
+* Now, in the panel for the plan you opened, select the tool you’re going to use to cut out the circuit board. It should match the tool selected in the G-code, which, in this case, is a 1/32" flat endmill.
 
 Your file is ready! Next comes the tool setup.
 
