@@ -1,60 +1,50 @@
 ## Hello World (Otherplan Public Beta) - Maker Garage Edition
 
-The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs in classrooms, for hobby projects, or for manufacture.
+The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs.  
 
-In this tutorial, we use the cross-platform version of Otherplan so you can use your Mac or PC to make a light-up circuit board that displays the famous “Hello World” startup message. The rack that extends from the side of the finished project even gives you a charming yet handy way to store the hardware included with your Othermill. It’s adorable and functional!
+In this tutorial, you will use Otherplan, the software that drives the CNC mill. It's already installed on PC next to the Othermill. 
 
-This tutorial is designed for Othermill beginners, and we will walk you through all the steps.
+This tutorial is designed for Othermill and CNC beginners, and we will walk you through all the steps.
 
 This tutorial covers:
-•Using Otherplan with G-code (the file is provided in the next step)
-•Getting familiar with Otherplan and the Othermill
-•Using FR-1 as a structural building material
 
-The Othermill comes with all the materials needed to complete this project — the only additional thing you’ll need is a soldering iron and diagonal cutters.
+* Getting familiar with Otherplan 
+* Getting familiar with basic operations of the Othermill: loading tools, loading material, running a job
+* Using Otherplan with a PCB design (the file is provided in the next step)
 
-Step 1: Materials, Tools, Files, and Skills
+You will find the wrenches, end mill and pre-cut pieces of MDF in the drawer under the Othermill.
+
+### Step 1: Materials, Tools, Files
 
 hw3-1 
 
 Tools
-•Othermill includes handy accessories like spindle wrenches and end mills
-•Computer running Mac OS X or Windows, with Otherplan Public Beta installed
-•Soldering iron and solder
-•Diagonal cutters for clipping wires
-•Calipers to measure your board (optional). Calipers are available at most hardware stores, are easy to use, and can range in price from inexpensive to absolutely shocking. They’re useful for very tiny, accurate measurements, more so than a ruler or by eyeball.
-•Helping hands tool aka “third hand,” to hold your circuit board in place while soldering (optional)
+* Computer running Otherplan
+* Calipers to measure your board
+* 2 wrenches
+* end mill
+* vacuum cleaner to clean-up when you're done
 
-Materials (all included in the Othermill’s Hello World Kit, which comes with the mill)
-•Single-sided FR-1 printed circuit board blank
-•22-ohm resistors (2)
-•LEDs (2)
-•Coin cell battery, 3-volt, CR2032
-•Coin cell battery holder
-•Double-sided sticky tape
+
+Materials
+* 2"x2" MDF board
+* Double sided tape
+
 
 Files
-•HelloWorld.nc 
+* HelloWorld.brd 
 
-Skills
-•Basic understanding of how a simple electrical circuit works
-•Basic soldering skills
-•Basic understanding of what milling is
-•OR the willingness to pick these skills up while you make this project. It might take a little longer, but if you’ve never done it before, you’ll feel like you just invented fire!
 
-Step 2: Set Up Otherplan and Your Othermill
+### Step 2: Set Up Otherplan and Your Othermill
 
-Follow these steps to set up your mill. For a complete walkthrough of unboxing and setting up your mill for its first use, see our Getting Started guide.
-•Make sure your mill is plugged in to a grounded electrical outlet.
-•Connect the USB cable to the back of the Othermill and to your computer.
-•Download and install Otherplan. To do this, click Download on the Otherplan webpage, double-click the file for OS X or Windows, and install according to the methods of your operating system.
-•Open Otherplan by double-clicking on the icon, which should be wherever you chose to save it.
-•Turn on your Othermill by pushing the power button on the back of the machine.
-•Enjoy the mill’s cheerful beeping startup (these beeps sound only when all the windows are in place).
-•In Otherplan, a dialogue will pop up asking you to “Start Homing” the machine. Homing tells the machine where it is in space and makes sure the position of the tool in the machine matches the position of the tool in the software. This ensures that all your cuts are exactly where you want them to be.
-•Click the Start Homing button.
+* Login to the PC
+* Open Otherplan by double-clicking on the icon on the desktop
+* Turn on your Othermill by pushing the power button on the back of the machine.
+* Enjoy the mill’s cheerful beeping startup (these beeps sound only when all the windows are in place).
+* In Otherplan, a dialogue will pop up asking you to “Start Homing” the machine. Homing tells the machine where it is in space and makes sure the position of the tool in the machine matches the position of the tool in the software. This ensures that all your cuts are exactly where you want them to be.
+* Click the Start Homing button.
 
-hwpb4 
+![](https://othermachine.co/assets/hwpb4.jpg)
 
 The Othermill will go through its homing procedure, which will take a few seconds. You’re now ready to set up your file!
 
