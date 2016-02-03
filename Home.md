@@ -1,6 +1,6 @@
 ## Welcome to CNC 101
 
-These hands-on lessons will get you up to speed on the basics of CNC milling with the equipment we have at the Garage. You will start with the "Othermill" - an easy to use desktop mill that works great for milling small objects, engraving and making PCBs. The training is "self-service" but please drop a mail to **MakerGarageCNC** before getting stated and if you need any help. 
+These hands-on lessons will get you up to speed on the basics of CNC milling with the equipment we have at the Garage. You will start with the "Othermill" - an easy to use desktop mill that works great for milling small objects, engraving and making PCBs. The training is "self-service" but please drop a mail to **MakerGarageCNC** before getting started and if you need any help. 
 
 ## Part 1 - The Basics - Apx 1 hour 
 Link: [Hello World Project](Hello-World)
