@@ -34,7 +34,7 @@ Materials
 
 
 Files
-* HelloWorld.brd 
+* [Hello_World_V2.brd](https://othermachine.co/assets/Hello_World_V2.brd) 
 
 
 ### Step 2: Set Up Otherplan and Your Othermill
