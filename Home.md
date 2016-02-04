@@ -14,7 +14,7 @@ It's hands on, take it at the Othermill setup in the B27 Garage.
 After taking this, you'll be able to explore other training material and projects from the [Other Machine site](https://othermachine.co/support/).
 
 
-## Part 2 – Fusion 360 Basics
+## Part 2 – Fusion 360 Basics - A few hours
 Link: [Learning Fusion 360](http://fusion360.autodesk.com/learning/learning.html?guid=GUID-CC9A8E39-356C-43EA-9EDD-0E9C1321E0F2)
 
 The following modules will be of most use for CNC Milling:
