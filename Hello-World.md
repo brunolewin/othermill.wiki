@@ -34,7 +34,7 @@ Materials
 
 
 Files
-* [Hello_World_V2.brd](https://othermachine.co/assets/Hello_World_V2.brd) 
+* [Hello_World_Mini.brd](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/Hello_World_Mini.brd) 
 
 
 ### Step 2: Set Up Otherplan and Your Othermill
@@ -51,13 +51,13 @@ Files
 The Othermill will go through its homing procedure, which will take a few seconds. You’re now ready to set up your file!
 
 ### Step 3: Set Up Your File in Otherplan
-* In Otherplan, click Open Files and select the HelloWorld.brd file that you downloaded.
+* In Otherplan, click Open Files and select the Hello_World_Mini.brd file that you downloaded.
 * You’ll see a rendered version of the file appear on the machining bed in Otherplan, and the file name should appear on the right side of the screen with some options and buttons below. The material dimensions haven’t been set yet, however, so while the file will appear on the top of the material, it will still look strange.
 
 ![](https://othermachine.co/assets/pb31.jpg)
 pb31 
 * On the right-hand side of the screen, you’ll see the Configure column, which is made of expandable menus labeled Tool, Material, and Move By, followed by a button labeled Open Files.
-* Expand out the Material arrow, and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your FR-1 PCB blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
+* Expand out the Material arrow, and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your MDF blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
 
 
 ![](https://othermachine.co/assets/pb32.jpg)
@@ -125,7 +125,7 @@ Step 6: Cut Your Board
 
 It’s a good idea to stay close by your mill while it’s cutting. Never leave a working mill unattended.
 * Grab whatever you need to get cozy with your Othermill for the next hour or so.
-* Click the Start Cutting button inside the “HelloWorld.brd” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
+* Click the Start Cutting button inside the “Hello_World_Mini.brd” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
 
 ![](https://othermachine.co/assets/pb61.jpg)
 pb61 
@@ -144,13 +144,10 @@ hw 6 scrape-1
 ![](https://othermachine.co/assets/pb31.jpg)
 hw6 scotch-1 
 
-Note: Due to occasional variation in PCB blank thickness, you might notice that when the machine starts cutting, it’s just grazing the surface of the board; this is fine — it will cut all the way through the copper if you let the job complete.
+Note: Due to occasional variation in blank thickness, you might notice that when the machine starts cutting, it’s just grazing the surface of the board; this is fine, just let the job complete.
 
+Congratulations, you’ve just made your first project on the Othermill! You can now go explore more on the [Other Machine website](http://othermachine.co).
 
-Congratulations, you’ve just made your first project on the Othermill!
-
-We hope you make many more, and when you do, share them with us! Find us @othermachine on Twitter and also on Facebook.
+We hope you make many more, and when you do, share them with us! 
 
 Have questions? Email us at CNCTalk and we’ll be happy to help!
-
-For more information about new kits, store goodies, stories we tell, and machine updates, check us out at othermachine.co.
