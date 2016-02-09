@@ -35,7 +35,10 @@ Link: [Making a custom ring](https://othermachine.co/support/tutorials/custom-al
 
 You will learn the workflow from CAM software (what you use to go from a 3D design to a series of machining operations) to a CNC mill. Most of the complicated aspects of 3D design and machining are already defined so you can focus on the workflow.
 
-Go through the course by installing software on your own computer. You will only need the **Othermill** for the last step (machining the part). **Please use wood or foam rather than metal.**
+Go through the course by installing software on your own computer. You will only need the **Othermill** for the last step (machining the part). **Please do not use metal - use the MDF board instead.**
+
+Link to the required 3D file: [Ring Fusion file.f3d](http://www.instructables.com/files/orig/FCJ/25ST/IDBI2TN1/FCJ25STIDBI2TN1.f3d) (Make sure to save as "Ring Fusion file.f3d")
+
 
 ## Part 4 – Complete a simple project end-to-end 
 _This is a prereq to taking training for using the larger mills._ 
