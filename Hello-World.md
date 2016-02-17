@@ -17,8 +17,7 @@ You will find the wrenches, end mill and pre-cut pieces of material in the drawe
 ### Step 1: Materials, Tools, Files
 
 
-![](assets/t1p01.jpg)
-hw3-1 
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/01-materials.JPG)
 
 Tools
 * Computer running Otherplan
