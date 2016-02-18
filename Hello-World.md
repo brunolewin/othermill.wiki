@@ -45,7 +45,7 @@ Files
 * In Otherplan, a dialogue will pop up asking you to “Start Homing” the machine. Homing tells the machine where it is in space and makes sure the position of the tool in the machine matches the position of the tool in the software. This ensures that all your cuts are exactly where you want them to be.
 * Click the Start Homing button.
 
-![](https://othermachine.co/assets/hwpb4.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/01-home.png)
 
 The Othermill will go through its homing procedure, which will take a few seconds. You’re now ready to set up your file!
 
@@ -53,13 +53,13 @@ The Othermill will go through its homing procedure, which will take a few second
 * In Otherplan, click Open Files and select the Hello_World_Mini.brd file that you downloaded.
 * You’ll see a rendered version of the file appear on the machining bed in Otherplan, and the file name should appear on the right side of the screen with some options and buttons below. The material dimensions haven’t been set yet, however, so while the file will appear on the top of the material, it will still look strange.
 
-![](https://othermachine.co/assets/pb31.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/02-open-file.png)
 pb31 
 * On the right-hand side of the screen, you’ll see the Configure column, which is made of expandable menus labeled Tool, Material, and Move By, followed by a button labeled Open Files.
 * Expand out the Material arrow, and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your MDF blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
 
 
-![](https://othermachine.co/assets/pb32.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/03-set-size.png)
 pb32 
 * Use your calipers to measure the width, length and thickness of your material. 
 
