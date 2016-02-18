@@ -112,11 +112,11 @@ Now it’s time to position your board in the machine!
 * Expand out the Move By arrow underneath the materials settings. Click the Loading button. This will bring the bed of the mill forward.
 * On the backside of the blank, put an even, non-overlapping layer of double-sided tape across the entire surface.
 
-![](https://othermachine.co/assets/pb51.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/02-taping.JPG)
 pb51 
 * Flip the board tape side down, and stick it to the bed of the mill so that the bottom left corner of the board is flush with the bottom left corner of the aluminum bed.
 
-![](https://othermachine.co/assets/pb52.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/03-fixing.JPG)
 pb52 
 * Click on the Home button to retract the bed to the home position.
 
@@ -129,14 +129,14 @@ It’s a good idea to stay close by your mill while it’s cutting. Never leave 
 ![](https://othermachine.co/assets/pb61.jpg)
 pb61 
 
-![](https://othermachine.co/assets/hw6%20carve-1.jpg)
+![](https://github.com/brunolewin/othermill/blob/master/helloworld/images/04-milling.JPG)
 hw6 carve-1 
 * When the mill is finished, vacuum all the chips out and click the Loading button. Grab a putty scraper and gently pry up the board as well as the separated pieces that were cut from it.
 
-![](https://othermachine.co/assets/hw6%20vacuumed-1.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/05-complete.JPG)
 hw6 vacuumed-1 
 
-![](https://othermachine.co/assets/hw%206%20scrape-1.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/06-remove.JPG)
 hw 6 scrape-1 
 * Clean the edges of your board with a Scotch-Brite pad and use a knife or engraving bit to clear out the slots.
 
