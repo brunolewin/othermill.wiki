@@ -87,6 +87,10 @@ pb41
 
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/13-set-tool-d.png)
 pb43 
+
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/14-set-tool-e.png)
+
+
 * The collet is the round device with a hole through it that holds your tool in the machine. It should already be installed on the mill. If you need to put it back, fit the collet, wide end first, into the collet nut, the threaded piece on the end of the spindle where you would expect a tool to go. Then, screw the nut loosely back onto the spindle shaft.
 
 ![](https://othermachine.co/assets/Inserting-collet-1.gif)
