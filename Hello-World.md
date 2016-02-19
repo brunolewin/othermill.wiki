@@ -68,24 +68,24 @@ pb33
 * Enter the width as the x value, the length as the y value, and the thickness as the z value.
 * In the Placement bar directly underneath the z value for the material dimension, enter in .003" (0.076mm) in the z field of the Placement drop-down. This will raise the plan .003" (0.076mm) to make up for the thickness of the tape underneath the board.
 
-![](https://othermachine.co/assets/pb34.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/04-set-position.PNG)
 pb34 
-* Now, in the panel for the plan you opened, select the tool you’re going to use to cut out the circuit board. It should match the tool selected in the G-code, which, in this case, is a 1/32" flat endmill.
+* Now, in the panel for the plan you opened, select the tool you’re going to use to cut out the circuit board, in this case, is a 1/32" flat end mill, if not already selected.
 
 Your file is ready! Next comes the tool setup.
 
 ### Step 4: Set Up Your Tool
 * In the upper-right corner of the Otherplan window, click on Set to set your tool. This will lower the z-carriage, making it easier to install an endmill, and it will also bring up a dialogue box to walk you through the tool-changing process.
 
-![](https://othermachine.co/assets/pb42.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/11-set-tool-b.png)
 pb42 
 
-![](https://othermachine.co/assets/pb41.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/12-set-tool-c.png)
 pb41 
 
 * In the dialogue box in Otherplan, click Continue and select the tool you want to use. Make sure to choose the 1/32" flat end mill.
 
-![](https://othermachine.co/assets/pb43.jpg)
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/13-set-tool-d.png)
 pb43 
 * The collet is the round device with a hole through it that holds your tool in the machine. It should already be installed on the mill. If you need to put it back, fit the collet, wide end first, into the collet nut, the threaded piece on the end of the spindle where you would expect a tool to go. Then, screw the nut loosely back onto the spindle shaft.
 
