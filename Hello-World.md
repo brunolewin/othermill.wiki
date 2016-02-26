@@ -23,7 +23,7 @@ Tools
 * Computer running Otherplan
 * Calipers to measure your board
 * 2 wrenches
-* end mill
+* end mill (1/32")
 * vacuum cleaner to clean-up when you're done
 
 
@@ -33,14 +33,14 @@ Materials
 
 
 Files
-* [Hello_World_Mini.brd](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/Hello_World_Mini.brd) 
+* [Hello_World_Mini.brd](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/Hello_World_Mini.brd) - Make sure to save it as a BRD file!
 
 
 ### Step 2: Set Up Otherplan and Your Othermill
 
 * Login to the PC
 * Open Otherplan by double-clicking on the icon on the desktop
-* Turn on your Othermill by pushing the power button on the back of the machine.
+* Turn on your Othermill using the power switch on the back of the machine.
 * Enjoy the mill’s cheerful beeping startup (these beeps sound only when all the windows are in place).
 * In Otherplan, a dialogue will pop up asking you to “Start Homing” the machine. Homing tells the machine where it is in space and makes sure the position of the tool in the machine matches the position of the tool in the software. This ensures that all your cuts are exactly where you want them to be.
 * Click the Start Homing button.
@@ -56,12 +56,12 @@ The Othermill will go through its homing procedure, which will take a few second
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/02-open-file.png)
 pb31 
 * On the right-hand side of the screen, you’ll see the Configure column, which is made of expandable menus labeled Tool, Material, and Move By, followed by a button labeled Open Files.
-* Expand out the Material arrow, and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your MDF blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
+* Expand out the "Size" arrow under "Material", and click on the preset dimensions. They should expand out and provide editable fields for you to enter the dimensions of your MDF blank. (Make sure Otherplan is set to view the units you’d like to work with using View > Show Units in Inches/mm.)
 
 
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/03-set-size.png)
 pb32 
-* Use your calipers to measure the width, length and thickness of your material. 
+* Use your calipers to measure the width, length and thickness of your material.
 
 ![](https://othermachine.co/assets/pb33.jpg)
 pb33 
@@ -75,7 +75,7 @@ pb34
 Your file is ready! Next comes the tool setup.
 
 ### Step 4: Set Up Your Tool
-* In the upper-right corner of the Otherplan window, click on Set to set your tool. This will lower the z-carriage, making it easier to install an endmill, and it will also bring up a dialogue box to walk you through the tool-changing process.
+* In the upper-right corner of the Otherplan window, click on "Set" (or "Change" if a tool is already selected) to set your tool. This will lower the z-carriage, making it easier to install an endmill, and it will also bring up a dialogue box to walk you through the tool-changing process.
 
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/11-set-tool-b.png)
 pb42 
