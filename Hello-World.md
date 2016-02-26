@@ -122,7 +122,7 @@ pb51
 
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/03-fixing.JPG)
 pb52 
-* Click on the Home button to retract the bed to the home position.
+
 
 Step 6: Cut Your Board
 
