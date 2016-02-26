@@ -142,9 +142,6 @@ hw6 vacuumed-1
 
 * Clean the edges of your board and use a knife or engraving bit to clear out the holes.
 
-![](https://othermachine.co/assets/pb31.jpg)
-hw6 scotch-1 
-
 Note: Due to occasional variation in blank thickness, you might notice that when the machine starts cutting, it’s just grazing the surface of the board; this is fine, just let the job complete.
 
 Congratulations, you’ve just made your first project on the Othermill! You can now go explore more on the [Other Machine website](http://othermachine.co).
