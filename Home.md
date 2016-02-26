@@ -32,6 +32,7 @@ You can also do this _after_ doing Part 3
 
 ## Part 3 – Milling from an existing Fusion 360 project - Apx 2 hours 
 **Please do not use metal - use the MDF board instead.**
+
 Link: [Making a custom ring](https://othermachine.co/support/tutorials/custom-aluminum-and-brass-rings/)
 
 You will learn the workflow from CAM software (what you use to go from a 3D design to a series of machining operations) to a CNC mill. Most of the complicated aspects of 3D design and machining are already defined so you can focus on the workflow.
