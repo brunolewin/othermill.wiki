@@ -127,8 +127,8 @@ pb52
 Step 6: Cut Your Board
 
 It’s a good idea to stay close by your mill while it’s cutting. Never leave a working mill unattended.
-* Grab whatever you need to get cozy with your Othermill for the next hour or so.
-* Click the Start Cutting button inside the “Hello_World_Mini.brd” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
+* Grab whatever you need to get cozy with your Othermill for the next 20 minutes or so.
+* Click the "Start Milling" button inside the “Hello_World_Mini.brd” panel. Watch as the mill cuts the traces, holes, and then outline of the file into the board.
 
 ![](https://othermachine.co/assets/pb61.jpg)
 pb61 
