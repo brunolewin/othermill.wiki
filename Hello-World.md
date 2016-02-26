@@ -140,9 +140,7 @@ hw6 carve-1
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/05-complete.JPG)
 hw6 vacuumed-1 
 
-![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/06-remove.JPG)
-hw 6 scrape-1 
-* Clean the edges of your board with a Scotch-Brite pad and use a knife or engraving bit to clear out the slots.
+* Clean the edges of your board and use a knife or engraving bit to clear out the holes.
 
 ![](https://othermachine.co/assets/pb31.jpg)
 hw6 scotch-1 
