@@ -29,9 +29,11 @@ The following modules will be of most use for CNC Milling:
 
 You can also do this _after_ doing Part 3
 
+## Intermission - see a video of the end-to-end process for using Fusion 360 with the othermill
+Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.youtube.com/watch?v=7BO7LgG6Hw4)
 
 ## Part 3 – Milling from an existing Fusion 360 project - Apx 2 hours 
-**Please do not use metal - use the MDF board instead.**
+** !!!!!!! Please do not use metal - use the MDF board instead. !!!!!!!!!**
 
 Link: [Making a custom ring](https://othermachine.co/support/tutorials/custom-aluminum-and-brass-rings/)
 
