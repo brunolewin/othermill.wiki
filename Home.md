@@ -17,6 +17,8 @@ It's hands on, take it at the Othermill setup in the B27 Garage.
 
 After taking this, you'll be able to explore other training material and projects from the [Other Machine site](https://othermachine.co/support/).
 
+See [PCB Section in Garage Notebook](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FPCBs%7C8C7DE9A3-99ED-4150-889C-67E4F97A738D%2F%29) for more tips.
+
 ## Intermission - see a video of the end-to-end process for using Fusion 360 with the othermill
 Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.youtube.com/watch?v=7BO7LgG6Hw4)
 
