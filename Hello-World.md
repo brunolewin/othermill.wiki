@@ -114,6 +114,8 @@ pb44
 
 Now it’s time to position your board in the machine!
 * Expand out the Move By arrow underneath the materials settings. Click the Loading button. This will bring the bed of the mill forward.
+
+![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/otherplan/loading-button.png)
 * On the backside of the blank, put an even, non-overlapping layer of double-sided tape across the entire surface.
 
 ![](https://raw.githubusercontent.com/brunolewin/othermill/master/helloworld/images/02-taping.JPG)
