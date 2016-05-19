@@ -27,10 +27,11 @@ Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.y
 
 
 ## Part 2 – Fusion 360 Basics - A few hours
-[Fusion 360 for Beginners Webinar (48min video)](https://www.youtube.com/watch?v=gu7Nm0ygaow)
- 
-[Learning Fusion 360](http://fusion360.autodesk.com/learning/learning.html?guid=GUID-CC9A8E39-356C-43EA-9EDD-0E9C1321E0F2)
+A good video on basics: [Fusion 360 for Beginners Webinar (48min video)](https://www.youtube.com/watch?v=gu7Nm0ygaow)
 
+101 Workshops at the Garage: [Fusion 360 CAD/CNC 101](http://aka.ms/f360cnc)
+
+The Fusion 360 site: [Learning Fusion 360](http://fusion360.autodesk.com/learning/learning.html?guid=GUID-CC9A8E39-356C-43EA-9EDD-0E9C1321E0F2)
 The following modules will be of most use for CNC Milling:
 * Getting Oriented
 * Sketch
