@@ -17,6 +17,8 @@ It's hands on, take it at the Othermill setup in the B27 Garage.
 
 After taking this, you'll be able to explore other training material and projects from the [Other Machine site](https://othermachine.co/support/).
 
+You will find end-mills in the drawer under the mill. You can use the 1/8" end-mills for soft materials. The 1/32" is for PCB only. Otherwise, please bring your own [more info](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FBits%7C71F513D7-911A-40E0-B1B9-254C4A2D0FB8%2F%29)
+
 See [PCB Section in Garage Notebook](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FPCBs%7C8C7DE9A3-99ED-4150-889C-67E4F97A738D%2F%29) for more tips.
 
 **SAFETY NOTE**: Do not use the common FR-4 PCB blanks as these produce very nasty fiberglass dust - only use FR-1!
