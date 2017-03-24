@@ -39,7 +39,8 @@ Files
 ### Step 2: Set Up Otherplan and Your Othermill
 
 * Login to the PC
-* Open Otherplan by double-clicking on the icon on the desktop
+* Open Otherplan by double-clicking on the icon on the desktop. If you're practicing at home, you can install it from [here](https://othermachine.co/otherplan/)
+.
 * Turn on your Othermill using the power switch on the back of the machine.
 * Enjoy the mill’s cheerful beeping startup (these beeps sound only when all the windows are in place).
 * In Otherplan, a dialogue will pop up asking you to “Start Homing” the machine. Homing tells the machine where it is in space and makes sure the position of the tool in the machine matches the position of the tool in the software. This ensures that all your cuts are exactly where you want them to be.
