@@ -1,10 +1,11 @@
 ## Hello World - Maker Garage Edition
 
-The [Othermill](https://othermachine.co/othermill/features/) is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs. This is tutorial is based on [Other Machine's Hello World](https://othermachine.co/support/tutorials/hello-world-otherplan-public-beta/) and modified with their permission to make it shorter and use cheaper material!
+The Othermill is an easy-to-use desktop CNC mill that can fabricate amazing things out a variety of materials, including wood and metal. It’s also great for prototyping PCBs. This tutorial is based on Other Machine's Hello World project and modified with their permission to make it shorter and use cheaper material! 
 
 This tutorial is designed for Othermill and CNC beginners, and we will walk you through all the steps.
 
 You will use Otherplan, the software that drives the CNC mill. It's already installed on PC next to the Othermill in the Garage. 
+
 
 This tutorial covers:
 
@@ -39,7 +40,7 @@ Files
 ### Step 2: Set Up Otherplan and Your Othermill
 
 * Login to the PC
-* Open Otherplan by double-clicking on the icon on the desktop. If you're practicing at home, you can install it from [here](https://othermachine.co/otherplan/)
+* Open the Bantam Tools software by double-clicking on the icon on the desktop of the PC connected to the mill in the B27 Garage. If you're practicing at elsewhere, you can install the software from [here](http://resources.bantamtools.com/software-download/)
 .
 * Turn on your Othermill using the power switch on the back of the machine.
 * Enjoy the mill’s cheerful beeping startup (these beeps sound only when all the windows are in place).
