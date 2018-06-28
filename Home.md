@@ -27,7 +27,7 @@ See [PCB Section in Garage Notebook](https://microsoft.sharepoint.com/teams/gara
 
 ## Part 1B - Alternative Othermill Basics - Engraving Dog Tags with SVG Files - Apx 1 hour
 
-If you're more comfortable with SVG files than PCBs, consider the [Engraving Dog Tags with SVG Files](https://support.bantamtools.com/hc/en-us/articles/115001605814-Engraving-Dog-Tags-with-SVG-Files). Rather than using metal dog tag, use some thin plywood.  
+If you're more comfortable with SVG files than PCBs, consider the [Engraving Dog Tags with SVG Files](https://support.bantamtools.com/hc/en-us/articles/115001605814-Engraving-Dog-Tags-with-SVG-Files). Rather than using a metal dog tag, use some thin plywood!  
 
 ## Intermission - see a video of the end-to-end process for using Fusion 360 with the othermill
 Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.youtube.com/watch?v=7BO7LgG6Hw4)
