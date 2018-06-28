@@ -8,7 +8,7 @@ The training is "self-service" and the mill is open to anyone with Garage access
 Click [here](http://igroup/join/MakerGarageOthermill) to join the MakerGarageOthermill distribution list. 
 No longer interested? Click [here](http://igroup/leave/MakerGarageOthermill) to leave.
 
-## Part 1 - Othermill Basics - Apx 1 hour 
+## Part 1A - Othermill Basics - Apx 1 hour 
 Link: [Hello World Project](Hello-World)
 
 _This is a prereq to using the Othermill for other projects._
@@ -25,6 +25,9 @@ See [PCB Section in Garage Notebook](https://microsoft.sharepoint.com/teams/gara
 
 **SAFETY NOTE**: Do not use the common FR-4 PCB blanks as these produce very nasty fiberglass dust - only use FR-1!
 
+## Part 1B - Alternative Othermill Basics - Engraving Dog Tags with SVG Files - Apx 1 hour
+
+If you're more comfortable with SVG files than PCBs, consider the [Engraving Dog Tags with SVG Files](https://support.bantamtools.com/hc/en-us/articles/115001605814-Engraving-Dog-Tags-with-SVG-Files). Rather than using metal dog tag, use some thin plywood.  
 
 ## Intermission - see a video of the end-to-end process for using Fusion 360 with the othermill
 Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.youtube.com/watch?v=7BO7LgG6Hw4)
