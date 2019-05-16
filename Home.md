@@ -4,7 +4,7 @@ These hands-on lessons will get you up to speed on the basics of CNC milling wit
 
 The training is "self-service" and the mill is open to anyone with Garage access, but please drop a mail to **Maker Garage  - Othermill Users** before getting started and if you need any help. The "registration" below helps track who is using the mill and keep everyone up-to-date on any important or interesting info.
 
-You're welcome to edit/improve this wiki - make sure you're logged in to GitHub.
+You're welcome to edit/improve this wiki - make sure you're logged into GitHub.
 
 ## Part 0 - Register
 Click [here](http://igroup/join/MakerGarageOthermill) to join the MakerGarageOthermill distribution list. 
