@@ -7,7 +7,7 @@ The training is "self-service" and the mill is open to anyone with Garage access
 You're welcome to edit/improve this wiki - make sure you're logged into GitHub.
 
 ## Part 0 - Register
-Join the "Maker Garage - Othermill Users distribution" list via idweb.
+Join the **Maker Garage - Othermill Users** distribution list via idweb.
 
 ## Part 1A - Othermill Basics - Apx 1 hour 
 Link: [Hello World Project](Hello-World)
