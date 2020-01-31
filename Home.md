@@ -46,8 +46,8 @@ The following modules will be of most use for CNC Milling:
 You can also do this _after_ doing Part 3
 
 
-## Part 3 – Milling from an existing Fusion 360 project - Apx 2 hours 
-** !!!!!!! Again, do not use metal - use plywood or MDF board instead. !!!!!!!!!**
+## Part 3 – Milling from an existing Fusion 360 project - Apx 2 hours
+**Again, do not use metal - use plywood or MDF board instead.**
 
 Link: [Making a ring using Fusion 360](https://support.bantamtools.com/hc/en-us/articles/115003187966-Fusion-360-Aluminum-Rings)
 
