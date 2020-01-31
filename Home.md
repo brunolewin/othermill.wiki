@@ -1,34 +1,31 @@
-## Welcome to CNC 101
+## Welcome to CNC milling
 
-These hands-on lessons will get you up to speed on the basics of CNC milling with the equipment we have at the Garage. You will start with the "Othermill" - an easy to use desktop mill that works great for milling small objects, engraving and making PCBs. Note that the manufacturer of the machine changed name to "[Bantam Tools](https://bantamtools.com)" since we got this machine and some link might point to their old site.
+These hands-on lessons will get you up to speed on the basics of CNC milling with the equipment we have at the Garage. You will start with the "Othermill" - an easy to use desktop mill that works great for milling small objects, engraving and making PCBs. Note that the manufacturer changed its name to "[Bantam Tools](https://bantamtools.com)".
 
-The training is "self-service" and the mill is open to anyone with Garage access, but please drop a mail to **Maker Garage  - Othermill Users** before getting started and if you need any help. The "registration" below helps track who is using the mill and keep everyone up-to-date on any important or interesting info.
+Becoming proficient with CNC may take you a while. The training is "self-service" and meant to be taken at whatever pace works for you: the mill is available 24/7 to anyone with Garage access. Please drop a mail to **Maker Garage  - Othermill Users** before getting started and if you need any help. This "registration" helps track who is using the mill and keep everyone up-to-date on any important or interesting info. You're also welcome to edit/improve this wiki (you need to be logged into GitHub for that).
 
-You're welcome to edit/improve this wiki - make sure you're logged into GitHub.
+## Typical "learning path"
+
+1. Become familiar with basic operations of the machine - about an hour
+2. Execute simple "2.5 D" engraving projects - as long as you wish, typically a few hours
+3. Learn basics of Computer Assisted Design (CAD) - varies widely 4-40 hours, mill not required
+4. Learn basics of Computer Assisted Machining (CAM) - varies widely 3-10 hours
+(at this point, you'll be able to practice complex personal projects on the Othermill using a forgiving material like the pink insulation foam found in the Garage)
+5. Complete an end-to-end project project to showcase your proficiency and ability to safely operate the machine. This will allow you to graduate to the large milling machines.
 
 ## Part 0 - Register
 Join the **Maker Garage - Othermill Users** distribution list via idweb.
 
-## Part 1A - Othermill Basics - Apx 1 hour 
-Link: [Hello World Project](Hello-World)
+## Part 1 - Othermill Basics - Engraving a Dog Tag with SVG Files - Apx 1 hour
 
-_This is a prereq to using the Othermill for other projects._
+The goal is is easy course will allow to learn basic operation of a CNC mill: getting familiar with the Othermill, installing tools, preparing material, running a job, cleaning up. It's hands on, do it anytime at the Othermill in the B27 Maker Garage. 
 
-This easy course will allow to learn basic operation of a CNC mill: getting familiar with the Othermill, installing tools, preparing material, running a job. 
+After taking this, you'll be able to explore other training material and projects from the [Other Bantam Tools site](https://support.bantamtools.com/hc/en-us/categories/115000757983-Projects) - please limit yourself to materials approved at the garage (esp. no metal, other than FR-1 PCBs). 
 
-It's hands on, take it at the Othermill setup in the B27 Garage. 
+You will find end-mills in the drawer under the mill. You can use the the provided 1/8" end-mills as well as the "v shaped" engraving bits for soft materials. There is also a 1/32" end mill (for PCB only). Otherwise, please bring your own [more info](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FBits%7C71F513D7-911A-40E0-B1B9-254C4A2D0FB8%2F%29)
 
-After taking this, you'll be able to explore other training material and projects from the [Other Machine site](https://othermachine.co/support/).
+Now, grab a piece of plywood (rather than a metal dog tag) and follow [Engraving Dog Tags with SVG Files](https://support.bantamtools.com/hc/en-us/articles/360038821814-Engraving-Dog-Tags). 
 
-You will find end-mills in the drawer under the mill. You can use the 1/8" end-mills for soft materials. The 1/32" is for PCB only. Otherwise, please bring your own [more info](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FBits%7C71F513D7-911A-40E0-B1B9-254C4A2D0FB8%2F%29)
-
-See [PCB Section in Garage Notebook](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FPCBs%7C8C7DE9A3-99ED-4150-889C-67E4F97A738D%2F%29) for more tips.
-
-**SAFETY NOTE**: Do not use the common FR-4 PCB blanks as these produce very nasty fiberglass dust - only use FR-1!
-
-## Part 1B - Alternative Othermill Basics - Engraving Dog Tags with SVG Files - Apx 1 hour
-
-If you're more comfortable with SVG files than PCBs, consider the [Engraving Dog Tags with SVG Files](https://support.bantamtools.com/hc/en-us/articles/360038821814-Engraving-Dog-Tags). Rather than using a metal dog tag, use some thin plywood!  
 
 ## Intermission - see a video of the end-to-end process for using Fusion 360 with the othermill
 Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.youtube.com/watch?v=7BO7LgG6Hw4)
@@ -49,9 +46,8 @@ The following modules will be of most use for CNC Milling:
 You can also do this _after_ doing Part 3
 
 
-
 ## Part 3 – Milling from an existing Fusion 360 project - Apx 2 hours 
-** !!!!!!! Please do not use metal - use the MDF board instead. !!!!!!!!!**
+** !!!!!!! Again, do not use metal - use plywood or MDF board instead. !!!!!!!!!**
 
 Link: [Making a custom ring](https://othermachine.co/support/tutorials/custom-aluminum-and-brass-rings/)
 
