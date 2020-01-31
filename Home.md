@@ -18,7 +18,7 @@ Join the **Maker Garage - Othermill Users** distribution list via idweb.
 
 ## Part 1 - Othermill Basics - Engraving a Dog Tag with SVG Files - Apx 1 hour
 
-The goal is is easy course will allow to learn basic operation of a CNC mill: getting familiar with the Othermill, installing tools, preparing material, running a job, cleaning up. It's hands on, do it anytime at the Othermill in the B27 Maker Garage. 
+This section will allow to learn basic operation of a CNC mill: getting familiar with the Othermill, installing tools, preparing material, running a job, cleaning up. It's hands on, do it anytime at the Othermill in the B27 Maker Garage. Required software is installed on the PC connected to the mill. 
 
 After taking this, you'll be able to explore other training material and projects from the [Other Bantam Tools site](https://support.bantamtools.com/hc/en-us/categories/115000757983-Projects) - please limit yourself to materials approved at the garage (esp. no metal, other than FR-1 PCBs). 
 
