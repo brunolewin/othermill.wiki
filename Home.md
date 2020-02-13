@@ -22,7 +22,7 @@ This section will allow to learn basic operation of a CNC mill: getting familiar
 
 After taking this, you'll be able to explore other training material and projects from the [Other Bantam Tools site](https://support.bantamtools.com/hc/en-us/categories/115000757983-Projects) - please limit yourself to materials approved at the garage (esp. no metal, other than FR-1 PCBs). 
 
-You will find end-mills in the drawer under the mill. You can use the the provided 1/8" end-mills as well as the "v shaped" engraving bits for soft materials. There is also a 1/32" end mill (for PCB only). Otherwise, please bring your own [more info](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FBits%7C71F513D7-911A-40E0-B1B9-254C4A2D0FB8%2F%29)
+You will find end-mills in the drawer under the mill. You can use the the provided 1/8" end-mills as well as the "v shaped" engraving bits for soft materials. There is also a 1/32" end mill (for PCB only). Otherwise, please bring your own: [more info](https://microsoft.sharepoint.com/teams/garage/maker/_layouts/OneNote.aspx?id=%2Fteams%2Fgarage%2Fmaker%2FSiteAssets%2FMaker%20Garage%20Notebook&wd=target%28CNC%20Mills.one%7C6E5D7373-3F0C-4CA8-8572-80182BFD2D85%2FBits%7C71F513D7-911A-40E0-B1B9-254C4A2D0FB8%2F%29)
 
 Now, grab a piece of plywood (rather than a metal dog tag) and follow [Engraving Dog Tags with SVG Files](https://support.bantamtools.com/hc/en-us/articles/360038821814-Engraving-Dog-Tags). 
 
