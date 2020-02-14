@@ -2,7 +2,7 @@
 
 These hands-on lessons will get you up to speed on the basics of CNC milling with the equipment we have at the Garage. You will start with the "Othermill" - an easy to use desktop mill that works great for milling small objects, engraving and making PCBs. Note that the manufacturer changed its name to "[Bantam Tools](https://bantamtools.com)".
 
-Becoming proficient with CNC may take you a while. The training is "self-service" and meant to be taken at whatever pace works for you: the mill is available 24/7 to anyone with Garage access. Please drop a mail to **Maker Garage - Othermill Users** (search for "Othermill" on IDWeb)before getting started and if you need any help. This "registration" helps track who is using the mill and keep everyone up-to-date on any important or interesting info. You're also welcome to edit/improve this wiki (you need to be logged into GitHub for that). If you'd like to meet other users in person, consider coming to _Stay Late and Build (SLAB)_ on any Thursday at 5:30pm in Building 27.
+Becoming proficient with CNC may take you a while. The training is "self-service" and meant to be taken at whatever pace works for you: the mill is available 24/7 to anyone with Garage access. Please drop a mail to **Maker Garage - Othermill Users** (search for "Othermill" on IDWeb!) before getting started and if you need any help. This "registration" helps track who is using the mill and keep everyone up-to-date on any important or interesting info. You're also welcome to edit/improve this wiki (you need to be logged into GitHub for that). If you'd like to meet other users in person, consider coming to _Stay Late and Build (SLAB)_ on any Thursday at 5:30pm in Building 27.
 
 ## Typical "learning path"
 
