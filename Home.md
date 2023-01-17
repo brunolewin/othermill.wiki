@@ -32,7 +32,8 @@ Link: [The Process of Creating & Milling Digital Designs (videop)](https://www.y
 
 
 ## Part 2 – Fusion 360 Basics - A few hours
-A good video on basics: [Fusion 360 for Beginners Webinar (48min video)](https://www.youtube.com/watch?v=gu7Nm0ygaow)
+A good video on basics: [Fusion 360 Tutorial for Absolute Beginners (2020) (34 min video)](https://www.youtube.com/watch?v=qvrHuaHhqHI).
+(This video shows basic operations to design parts in Fusion 360. Note that first part shown is meant for 3D printing and can't easily be made on a CNC mill).
 
 101 Workshops at the Garage: [Fusion 360 CAD/CNC 101](https://aka.ms/cadcnc101)
 
